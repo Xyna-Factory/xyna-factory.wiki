@@ -11,3 +11,4 @@ The Xyna Factory also supports a variety of plugins located in the [clusterprodi
 
 ### Further Information
 * [Xyna Factory](https://github.com/GIP-SmartMercial/xyna/wiki/Xyna-Factory)
+* [Processing](https://github.com/GIP-SmartMercial/xyna/wiki/Processing)
