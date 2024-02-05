@@ -1,0 +1,6 @@
+### Single Character Wildcard support
+* Component: xyna-factory/server
+* Introduced with: Xyna 9.0.5.0
+* Status: Inactive (Activate by setting the XynaProperty: 'xyna.xnwh.persistence.support_single_character_wildcard' to true)
+* Link: https://github.com/Xyna-Factory/xyna-factory/issues/646
+* Description: Use the single character wildcard '_' in glob-expressions the same way '?' can be used as a wildcard for multiple characters.
