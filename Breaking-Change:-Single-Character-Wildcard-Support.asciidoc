@@ -1,7 +1,7 @@
 ### Single Character Wildcard support
 * Component: xyna-factory/server
 * Inactive in: 9.1.0.0
-* Active in:
+* Active in: 10.0.0.0
 * Activate by setting the XynaProperty: 'xyna.xnwh.persistence.support_single_character_wildcard' to true
 * Deactivate by setting the XynaProperty: 'xyna.xnwh.persistence.support_single_character_wildcard' to false
 * Link: https://github.com/Xyna-Factory/xyna-factory/issues/646
