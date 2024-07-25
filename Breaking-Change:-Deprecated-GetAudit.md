@@ -1,3 +1,4 @@
+### Deprecated GetAudit
 * Component: xyna-factory/modules/xact/http
 * Inactive in: 10.1.0.0
 * Active in:
