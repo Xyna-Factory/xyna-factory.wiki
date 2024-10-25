@@ -1,5 +1,5 @@
 ### Deprecated GetAudit
 * Component: xyna-factory/modules/xact/http
 * Inactive in: 10.1.0.0
-* Active in:
-* Description: xmcp.processmonitor.ProcessMonitorServices.getAudit is Deprecated and will be removed. Use filter callback instead.
+* Active in: 10.2.0.0
+* Description: xmcp.processmonitor.ProcessMonitorServices.getAudit is Deprecated and will be removed in version 10.3.0.0. Use filter callback instead.
