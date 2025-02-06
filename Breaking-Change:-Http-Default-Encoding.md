@@ -1,4 +1,4 @@
-### Default Encoding
+### Http Default Encoding
 * Component: xyna-factory/modules/xact/http
 * Inactive in: 10.3.0.0
 * Active in:
