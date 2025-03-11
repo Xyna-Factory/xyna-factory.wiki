@@ -1,4 +1,4 @@
-### OAS filter name
+### OAS Filtername
 * Component: xyna-factory/modules/xfmg/oas
 * Inactive in: 10.0.3.0
 * Active in: 10.0.4.0
